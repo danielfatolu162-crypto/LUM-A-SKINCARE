@@ -1,0 +1,74 @@
+/* =========================================================
+   LUMÉA SKINCARE - ANIMATIONS
+   ---------------------------------------------------------
+   Kept deliberately light: a short loader, a gentle float on
+   the hero jar, and small feedback animations for buttons.
+   To remove an animation, delete its block or its `animation:` line.
+   ========================================================= */
+
+/* ---------- Page loader ---------- */
+.loader {
+    position: fixed; inset: 0; z-index: 1000;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--cream);
+    transition: opacity .6s ease, visibility .6s ease;
+}
+.loader.hide { opacity: 0; visibility: hidden; }
+
+.loader-logo {
+    font-family: var(--font-heading);
+    font-size: 2.2rem; letter-spacing: .12em; color: var(--green);
+    animation: loaderFade 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes loaderFade {
+    from { opacity: .3; }
+    to   { opacity: 1; }
+}
+
+
+/* ---------- Hero product: very slow float ---------- */
+.hero-slide.active .hero-product {
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-8px); }
+}
+
+
+/* ---------- Hero text: soft rise when a slide becomes active ---------- */
+.hero-slide.active .hero-text {
+    animation: textRise .8s ease both;
+}
+
+@keyframes textRise {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: none; }
+}
+
+
+/* ---------- Header icons: tiny pop when a count changes ---------- */
+.badge-count.pop { animation: pop .35s ease; }
+
+@keyframes pop {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.35); }
+    100% { transform: scale(1); }
+}
+
+
+/* ---------- Product image hover zoom ---------- */
+.product-img img { transition: transform .5s ease; }
+.product-card:hover .product-img img { transform: scale(1.05); }
+
+
+/* ---------- Respect people who turn animations off ---------- */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

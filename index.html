@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Luméa Skincare - natural, dermatologist-tested skincare made with clean botanical ingredients.">
+    <meta name="theme-color" content="#1f4b2f">
+
+    <title>LUMÉA Skincare | Healthy, Glowing Skin Naturally</title>
+
+    <!-- Favicon (add assets/favicon.png later) -->
+    <link rel="icon" href="assets/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Our CSS (order matters) -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<!-- ============ LOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+    <span class="loader-logo">LUMÉA</span>
+</div>
+
+<!-- Skip link for keyboard users -->
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+    <div class="container header-inner">
+
+        <!-- Logo -->
+        <a href="#home" class="logo" aria-label="Luméa Skincare home">
+            <span class="logo-name">LUMÉA</span>
+            <span class="logo-sub">Skincare</span>
+        </a>
+
+        <!-- Navigation (becomes the slide-in menu on mobile) -->
+        <nav class="nav" id="nav" aria-label="Main navigation">
+
+            <div class="nav-top">
+                <span class="logo-name">LUMÉA</span>
+                <button class="nav-close" id="navClose" aria-label="Close menu">
+                    <i class="ri-close-line"></i>
+                </button>
+            </div>
+
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+
+                <li class="has-dropdown">
+                    <a href="#collections" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+                        Shop <i class="ri-arrow-down-s-line"></i>
+                    </a>
+                    <ul class="dropdown">
+                        <li><a href="#collections">Cleansers</a></li>
+                        <li><a href="#collections">Moisturizers</a></li>
+                        <li><a href="#collections">Serums</a></li>
+                        <li><a href="#collections">Sunscreens</a></li>
+                        <li><a href="#shop">Best sellers</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#ingredients" class="nav-link">Ingredients</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <a href="#shop" class="btn btn-primary nav-cta">Shop now</a>
+        </nav>
+
+        <!-- Header icons -->
+        <div class="header-actions">
+            <button class="icon-btn" id="searchOpen" aria-label="Search products">
+                <i class="ri-search-line"></i>
+            </button>
+            <a href="#contact" class="icon-btn hide-mobile" aria-label="Account">
+                <i class="ri-user-line"></i>
+            </a>
+            <button class="icon-btn" id="wishlistBtn" aria-label="Wishlist">
+                <i class="ri-heart-line"></i>
+                <span class="badge-count" id="wishlistCount">0</span>
+            </button>
+            <button class="icon-btn" id="cartOpen" aria-label="Open cart">
+                <i class="ri-shopping-cart-2-line"></i>
+                <span class="badge-count" id="cartCount">0</span>
+            </button>
+
+            <!-- Hamburger -->
+            <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- Dark overlay behind the mobile menu -->
+<div class="overlay" id="overlay"></div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+
+    <div class="hero-slides" id="heroSlides">
+
+        <!-- Slide 1 -->
+        <article class="hero-slide active">
+            <div class="hero-media">
+                <img class="hero-bg" src="assets/Luméa Hydrating Face Cream.png" alt="Luméa Hydrating Face Cream">
+                <!-- OPTIONAL floating product jar (transparent PNG only). Remove the comment tags to use it:
+                <img class="hero-product" src="assets/hero-product.png" alt="Luméa Hydrating Face Cream">
+                -->
+            </div>
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <span class="eyebrow">Natural skincare</span>
+                    <h1>Healthy, glowing skin, naturally.</h1>
+                    <p>Premium, skin-loving formulas made with natural ingredients to cleanse, hydrate, nourish and reveal your natural glow.</p>
+                    <div class="hero-buttons">
+                        <a href="#shop" class="btn btn-primary">Shop now <i class="ri-arrow-right-line"></i></a>
+                        <a href="#collections" class="btn btn-outline">Explore collection</a>
+                    </div>
+                    <ul class="hero-badges">
+                        <li><i class="ri-leaf-line"></i> Natural<br>ingredients</li>
+                        <li><i class="ri-flask-line"></i> Dermatologist<br>tested</li>
+                        <li><i class="ri-heart-3-line"></i> Cruelty<br>free</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="hero-slide">
+            <div class="hero-media">
+                <img class="hero-bg" src="assets/Luméa Hydrating Face Cream2.jpg" alt="">
+            </div>
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <span class="eyebrow">New: Vitamin C range</span>
+                    <h1>Brighter skin starts with one drop.</h1>
+                    <p>Our Vitamin C Serum fades dark spots, evens your skin tone and boosts everyday radiance.</p>
+                    <div class="hero-buttons">
+                        <a href="#shop" class="btn btn-primary">Shop serums <i class="ri-arrow-right-line"></i></a>
+                        <a href="#ingredients" class="btn btn-outline">See ingredients</a>
+                    </div>
+                    <ul class="hero-badges">
+                        <li><i class="ri-leaf-line"></i> Natural<br>ingredients</li>
+                        <li><i class="ri-flask-line"></i> Dermatologist<br>tested</li>
+                        <li><i class="ri-heart-3-line"></i> Cruelty<br>free</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="hero-slide">
+            <div class="hero-media">
+                <img class="hero-bg" src="assets/333.jpg" alt="Luméa Daily Protection">
+            </div>
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <span class="eyebrow">Daily protection</span>
+                    <h1>Protect your glow every single day.</h1>
+                    <p>Lightweight SPF 50 sunscreen that shields your skin without leaving a white cast.</p>
+                    <div class="hero-buttons">
+                        <a href="#shop" class="btn btn-primary">Shop sunscreen <i class="ri-arrow-right-line"></i></a>
+                        <a href="#about" class="btn btn-outline">Why Luméa</a>
+                    </div>
+                    <ul class="hero-badges">
+                        <li><i class="ri-leaf-line"></i> Natural<br>ingredients</li>
+                        <li><i class="ri-flask-line"></i> Dermatologist<br>tested</li>
+                        <li><i class="ri-heart-3-line"></i> Cruelty<br>free</li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+    </div>
+
+    <!-- Slider controls -->
+    <button class="hero-arrow prev" id="heroPrev" aria-label="Previous slide"><i class="ri-arrow-left-s-line"></i></button>
+    <button class="hero-arrow next" id="heroNext" aria-label="Next slide"><i class="ri-arrow-right-s-line"></i></button>
+    <div class="hero-dots" id="heroDots"></div>
+</section>
+
+
+<!-- PAGE 2: collections + best sellers (one screen) -->
+<div class="page">
+
+<!-- ============ COLLECTIONS ============ -->
+<section class="section collections" id="collections">
+    <div class="container">
+        <div class="section-head center">
+            <span class="eyebrow">Shop by need</span>
+            <h2>Explore our collections</h2>
+            <p>Targeted skincare solutions for every skin type and concern.</p>
+        </div>
+
+        <div class="collections-grid">
+            <a href="#shop" class="collection-card">
+                <div class="collection-img"><img src="assets/Cleansers.jpg" alt="Cleansers"></div>
+                <div class="collection-info">
+                    <h3>Cleansers</h3>
+                    <p>Deep clean, fresh skin</p>
+                </div>
+                <i class="ri-arrow-right-line collection-arrow"></i>
+            </a>
+
+            <a href="#shop" class="collection-card">
+                <div class="collection-img"><img src="assets/Moisturizers.jpg" alt="Moisturizers"></div>
+                <div class="collection-info">
+                    <h3>Moisturizers</h3>
+                    <p>Hydrate and lock in moisture</p>
+                </div>
+                <i class="ri-arrow-right-line collection-arrow"></i>
+            </a>
+
+            <a href="#shop" class="collection-card">
+                <div class="collection-img"><img src="assets/Serums.jpg" alt="Serums"></div>
+                <div class="collection-info">
+                    <h3>Serums</h3>
+                    <p>Target and treat skin concerns</p>
+                </div>
+                <i class="ri-arrow-right-line collection-arrow"></i>
+            </a>
+
+            <a href="#shop" class="collection-card">
+                <div class="collection-img"><img src="assets/Sunscreens.jpg" alt="Sunscreens"></div>
+                <div class="collection-info">
+                    <h3>Sunscreens</h3>
+                    <p>Protect, prevent and glow</p>
+                </div>
+                <i class="ri-arrow-right-line collection-arrow"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<!-- ============ BEST SELLERS ============ -->
+<!--
+    TO EDIT A PRODUCT: change the data-* values on the <article>
+    and the text/image inside. The cart reads the data-* values.
+    data-price is a plain number (no currency sign or commas).
+-->
+<section class="section shop" id="shop">
+    <div class="container shop-layout">
+
+        <div class="shop-intro">
+            <span class="eyebrow">Customer favorites</span>
+            <h2>Our best sellers</h2>
+            <p>The most loved skincare essentials by our customers.</p>
+            <a href="#shop" class="btn btn-primary">Shop best sellers <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <div class="carousel-wrap">
+            <button class="carousel-btn prev" data-carousel="productTrack" data-dir="-1" aria-label="Scroll products left"><i class="ri-arrow-left-s-line"></i></button>
+
+            <div class="carousel-track" id="productTrack">
+
+                <article class="product-card" data-id="cream" data-name="Hydrating Face Cream" data-price="14500" data-image="assets/product-1.png">
+                    <div class="product-img">
+                        <span class="tag">Best seller</span>
+                        <button class="wish-btn" aria-label="Add to wishlist"><i class="ri-heart-line"></i></button>
+                        <img src="assets/Luméa Hydrating Face Cream.png" alt="Hydrating Face Cream">
+                    </div>
+                    <h3>Hydrating Face Cream</h3>
+                    <p class="price">₦14,500</p>
+                    <p class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i> <span>(428)</span></p>
+                    <button class="btn btn-primary btn-sm add-cart"><i class="ri-shopping-cart-2-line"></i> Add to cart</button>
+                </article>
+
+                <article class="product-card" data-id="serum" data-name="Vitamin C Serum" data-price="12000" data-image="assets/product-2.png">
+                    <div class="product-img">
+                        <button class="wish-btn" aria-label="Add to wishlist"><i class="ri-heart-line"></i></button>
+                        <img src="assets/Serums.jpg" alt="Vitamin C Serum">
+                    </div>
+                    <h3>Vitamin C Serum</h3>
+                    <p class="price">₦12,000</p>
+                    <p class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i> <span>(376)</span></p>
+                    <button class="btn btn-primary btn-sm add-cart"><i class="ri-shopping-cart-2-line"></i> Add to cart</button>
+                </article>
+
+                <article class="product-card" data-id="cleanser" data-name="Gentle Cleanser" data-price="9500" data-image="assets/product-3.png">
+                    <div class="product-img">
+                        <span class="tag tag-new">New</span>
+                        <button class="wish-btn" aria-label="Add to wishlist"><i class="ri-heart-line"></i></button>
+                        <img src="assets/Cleansers.jpg" alt="Gentle Cleanser">
+                    </div>
+                    <h3>Gentle Cleanser</h3>
+                    <p class="price">₦9,500</p>
+                    <p class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i> <span>(310)</span></p>
+                    <button class="btn btn-primary btn-sm add-cart"><i class="ri-shopping-cart-2-line"></i> Add to cart</button>
+                </article>
+
+                <article class="product-card" data-id="sunscreen" data-name="Daily Sunscreen SPF 50" data-price="11000" data-image="assets/product-4.png">
+                    <div class="product-img">
+                        <button class="wish-btn" aria-label="Add to wishlist"><i class="ri-heart-line"></i></button>
+                        <img src="assets/Sunscreens.jpg" alt="Daily Sunscreen SPF 50">
+                    </div>
+                    <h3>Daily Sunscreen SPF 50</h3>
+                    <p class="price">₦11,000</p>
+                    <p class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i> <span>(295)</span></p>
+                    <button class="btn btn-primary btn-sm add-cart"><i class="ri-shopping-cart-2-line"></i> Add to cart</button>
+                </article>
+
+            </div>
+
+            <button class="carousel-btn next" data-carousel="productTrack" data-dir="1" aria-label="Scroll products right"><i class="ri-arrow-right-s-line"></i></button>
+        </div>
+    </div>
+</section>
+
+
+</div>
+
+<!-- PAGE 3: why Luméa + ingredients (one screen) -->
+<div class="page">
+
+<!-- ============ WHY LUMEA ============ -->
+<section class="difference" id="about">
+    <div class="container difference-grid">
+        <div class="difference-intro">
+            <span class="eyebrow">Why Luméa</span>
+            <h2>The Luméa difference</h2>
+            <p>More than skincare, a commitment to healthy, radiant skin with safe and effective formulas.</p>
+        </div>
+
+        <div class="difference-item">
+            <i class="ri-leaf-line"></i>
+            <h3>Clean formulas</h3>
+            <p>Free from harsh chemicals</p>
+        </div>
+        <div class="difference-item">
+            <i class="ri-shield-check-line"></i>
+            <h3>Dermatologist tested</h3>
+            <p>Safe and effective for all skin types</p>
+        </div>
+        <div class="difference-item">
+            <i class="ri-drop-line"></i>
+            <h3>Real results</h3>
+            <p>Visible, long-lasting glow</p>
+        </div>
+        <div class="difference-item">
+            <i class="ri-heart-3-line"></i>
+            <h3>Cruelty free</h3>
+            <p>Never tested on animals</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- ============ INGREDIENTS ============ -->
+<section class="ingredients" id="ingredients">
+    <div class="ingredients-grid">
+
+        <div class="ingredients-image">
+            <img src="assets/Luméa Hydrating Face Cream.png" alt="Aloe vera and a dropper of serum">
+        </div>
+
+        <div class="ingredients-text">
+            <span class="eyebrow">Natural goodness</span>
+            <h2>Powered by nature</h2>
+            <p>Effective, skin-loving ingredients that nourish, protect and restore your skin's natural balance.</p>
+            <a href="#ingredients" class="btn btn-primary">Learn more <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <ul class="ingredients-list">
+            <li>
+                <img src="assets/Cleansers.jpg" alt="Aloe vera">
+                <div>
+                    <h3>Aloe vera</h3>
+                    <p>Soothes and deeply hydrates the skin.</p>
+                </div>
+            </li>
+            <li>
+                <img src="assets/Moisturizers.jpg" alt="Vitamin C">
+                <div>
+                    <h3>Vitamin C</h3>
+                    <p>Brightens, evens skin tone and boosts glow.</p>
+                </div>
+            </li>
+            <li>
+                <img src="assets/Sunscreens.jpg" alt="Hyaluronic acid">
+                <div>
+                    <h3>Hyaluronic acid</h3>
+                    <p>Locks in moisture for plump, smooth skin.</p>
+                </div>
+            </li>
+        </ul>
+    </div>
+</section>
+
+
+</div>
+
+<!-- PAGE 4: results + reviews (one screen) -->
+<div class="page">
+
+<!-- ============ RESULTS (BEFORE / AFTER) ============ -->
+<section class="results" id="results">
+    <div class="container results-grid">
+
+        <div class="results-text">
+            <span class="eyebrow">Real results</span>
+            <h2>Visible transformation</h2>
+            <p>See the difference Luméa can make with consistent use.</p>
+        </div>
+
+        <!-- Drag the slider to compare. Replace before.jpg and after.jpg with the SAME size photos. -->
+        <div class="compare" id="compare">
+            <img class="compare-after" src="assets/after.jpg" alt="Skin after using Luméa">
+            <div class="compare-before-wrap" id="compareBefore">
+                <img class="compare-before" src="assets/before.jpg" alt="Skin before using Luméa">
+            </div>
+            <span class="compare-label label-before">Before</span>
+            <span class="compare-label label-after">After</span>
+            <div class="compare-handle" id="compareHandle"><i class="ri-arrow-left-right-line"></i></div>
+            <input type="range" min="0" max="100" value="50" id="compareRange" aria-label="Drag to compare before and after">
+        </div>
+
+        <ul class="stats">
+            <li><strong>93%</strong><span>Noticed brighter skin</span></li>
+            <li><strong>89%</strong><span>Saw smoother skin texture</span></li>
+            <li><strong>95%</strong><span>Would recommend Luméa</span></li>
+        </ul>
+    </div>
+</section>
+
+
+<!-- ============ REVIEWS ============ -->
+<section class="section reviews" id="reviews">
+    <div class="container">
+        <div class="section-head center">
+            <span class="eyebrow">Customer reviews</span>
+            <h2>What our customers say</h2>
+        </div>
+
+        <div class="carousel-wrap">
+            <button class="carousel-btn prev" data-carousel="reviewTrack" data-dir="-1" aria-label="Previous reviews"><i class="ri-arrow-left-s-line"></i></button>
+
+            <div class="carousel-track review-track" id="reviewTrack">
+
+                <article class="review-card">
+                    <img src="assets/Amaka O..jpg" alt="Amaka O.">
+                    <div>
+                        <h3>Amaka O.</h3>
+                        <p class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></p>
+                        <p>"My skin has never looked this good! The hydrating cream keeps my skin soft and glowing all day."</p>
+                    </div>
+                </article>
+
+                <article class="review-card">
+                    <img src="assets/Tolu M..jpg" alt="Tolu M.">
+                    <div>
+                        <h3>Tolu M.</h3>
+                        <p class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></p>
+                        <p>"The Vitamin C serum is a game changer! My dark spots have reduced and my skin looks much brighter."</p>
+                    </div>
+                </article>
+
+                <article class="review-card">
+                    <img src="assets/Deborah A.jpg" alt="Deborah A.">
+                    <div>
+                        <h3>Deborah A.</h3>
+                        <p class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></p>
+                        <p>"Gentle, effective and perfect for my sensitive skin. I love that the products are made with natural ingredients."</p>
+                    </div>
+                </article>
+
+            </div>
+
+            <button class="carousel-btn next" data-carousel="reviewTrack" data-dir="1" aria-label="Next reviews"><i class="ri-arrow-right-s-line"></i></button>
+        </div>
+    </div>
+</section>
+
+
+</div>
+
+<!-- PAGE 5: blog + newsletter (one screen) -->
+<div class="page">
+
+<!-- ============ BLOG ============ -->
+<section class="section blog" id="blog">
+    <div class="container blog-grid">
+
+        <div class="blog-intro">
+            <span class="eyebrow">Skincare tips</span>
+            <h2>From our blog</h2>
+            <p>Expert tips, routines and skin health insights to help you glow naturally.</p>
+            <a href="#blog" class="btn btn-primary">View all posts <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+        <article class="blog-card">
+            <a href="#blog" class="blog-img"><img src="assets/Daily skincare routine.jpg" alt="Daily skincare routine"></a>
+            <h3><a href="#blog">The ultimate daily skincare routine for glowing skin</a></h3>
+            <p class="meta"><i class="ri-calendar-line"></i> Jun 10, 2026 &nbsp; <i class="ri-time-line"></i> 5 min read</p>
+        </article>
+
+        <article class="blog-card">
+            <a href="#blog" class="blog-img"><img src="assets/Natural ingredients.jpg" alt="Natural ingredients"></a>
+            <h3><a href="#blog">5 natural ingredients your skin will love</a></h3>
+            <p class="meta"><i class="ri-calendar-line"></i> Jun 7, 2026 &nbsp; <i class="ri-time-line"></i> 4 min read</p>
+        </article>
+
+        <article class="blog-card">
+            <a href="#blog" class="blog-img"><img src="assets/Choosing a moisturizer.jpg" alt="Choosing a moisturizer"></a>
+            <h3><a href="#blog">How to choose the right moisturizer for your skin type</a></h3>
+            <p class="meta"><i class="ri-calendar-line"></i> Jun 3, 2026 &nbsp; <i class="ri-time-line"></i> 6 min read</p>
+        </article>
+    </div>
+</section>
+
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="newsletter">
+    <div class="container newsletter-inner">
+        <div class="newsletter-text">
+            <i class="ri-mail-send-line"></i>
+            <div>
+                <h2>Stay in the glow</h2>
+                <p>Subscribe to our newsletter for skincare tips, exclusive offers and new product launches.</p>
+            </div>
+        </div>
+
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+            <button type="submit" class="btn btn-primary">Subscribe <i class="ri-arrow-right-line"></i></button>
+        </form>
+        <p class="form-message" id="newsletterMessage" role="status"></p>
+    </div>
+</section>
+
+</div>
+
+</main>
+
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contact">
+    <div class="container footer-grid">
+
+        <div class="footer-brand">
+            <a href="#home" class="logo logo-light">
+                <span class="logo-name">LUMÉA</span>
+                <span class="logo-sub">Skincare</span>
+            </a>
+            <p>Premium skincare made with natural ingredients for healthy, radiant skin.</p>
+            <div class="socials">
+                <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                <a href="#" aria-label="TikTok"><i class="ri-tiktok-line"></i></a>
+                <a href="#" aria-label="X (Twitter)"><i class="ri-twitter-x-line"></i></a>
+                <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3>Quick links</h3>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About us</a>
+            <a href="#ingredients">Ingredients</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Shop</h3>
+            <a href="#collections">Cleansers</a>
+            <a href="#collections">Moisturizers</a>
+            <a href="#collections">Serums</a>
+            <a href="#collections">Sunscreens</a>
+            <a href="#shop">Bundles</a>
+            <a href="#shop">New arrivals</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Help</h3>
+            <a href="#">FAQs</a>
+            <a href="#">Shipping &amp; delivery</a>
+            <a href="#">Returns &amp; refunds</a>
+            <a href="#">Privacy policy</a>
+            <a href="#">Terms &amp; conditions</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Get in touch</h3>
+            <a href="mailto:support@lumea.com"><i class="ri-mail-line"></i> support@lumea.com</a>
+            <a href="tel:+2347012345678"><i class="ri-phone-line"></i> +234 701 234 5678</a>
+            <span><i class="ri-map-pin-line"></i> Lagos, Nigeria</span>
+        </div>
+    </div>
+
+    <div class="container footer-bottom">
+        <p>© <span id="year">2026</span> LUMÉA Skincare. All rights reserved.</p>
+        <div class="payments" aria-label="Accepted payment methods">
+            <span><i class="ri-visa-line"></i></span>
+            <span><i class="ri-mastercard-line"></i></span>
+            <span><i class="ri-apple-fill"></i> Pay</span>
+            <span><i class="ri-google-fill"></i> Pay</span>
+        </div>
+    </div>
+</footer>
+
+
+<!-- ============ CART DRAWER ============ -->
+<aside class="drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head">
+        <h2>Your cart</h2>
+        <button class="icon-btn" id="cartClose" aria-label="Close cart"><i class="ri-close-line"></i></button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+        <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">₦0</strong></div>
+        <button class="btn btn-primary btn-block" id="checkoutBtn">Checkout</button>
+    </div>
+</aside>
+
+<!-- ============ SEARCH MODAL ============ -->
+<div class="search-modal" id="searchModal" aria-hidden="true">
+    <div class="search-box" role="dialog" aria-label="Search products">
+        <div class="search-field">
+            <i class="ri-search-line"></i>
+            <input type="search" id="searchInput" placeholder="Search products, e.g. serum" autocomplete="off">
+            <button class="icon-btn" id="searchClose" aria-label="Close search"><i class="ri-close-line"></i></button>
+        </div>
+        <ul class="search-results" id="searchResults"></ul>
+    </div>
+</div>
+
+<!-- Small message popup -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Back to top -->
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="ri-arrow-up-line"></i></button>
+
+<script src="js/app.js"></script>
+</body>
+</html>
